@@ -1,0 +1,8 @@
+.dn-panel{position:absolute;right:16px;top:72px;z-index:10;display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(0,0,0,.45);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:12px 10px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.dn-panel__btns{display:flex;flex-direction:column;gap:4px}
+.dn-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;color:#fff;transition:background .2s,border-color .2s,transform .15s}
+.dn-btn:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);transform:scale(1.1)}
+.dn-btn--active{background:rgba(56,189,248,.25);border-color:rgba(56,189,248,.6);box-shadow:0 0 12px rgba(56,189,248,.3)}
+.dn-btn--auto.dn-btn--active{animation:shimmer 2s ease-in-out infinite}
+.dn-panel__label{font-family:Nunito,sans-serif;font-size:.6rem;font-weight:800;letter-spacing:1.5px;color:rgba(255,255,255,.4);text-transform:uppercase}
+@media(max-width:600px){.dn-panel{right:10px;top:66px;padding:8px 7px}.dn-btn{width:32px;height:32px;font-size:.9rem}}

@@ -1,0 +1,26 @@
+.fish-tank{position:fixed;inset:0;overflow:hidden;cursor:crosshair;user-select:none;transition:background 3s ease}
+.tank-water-overlay{position:absolute;inset:0;z-index:1;pointer-events:none;transition:background 3s ease}
+.user-fish{position:absolute;transform:translate(-50%,-50%);pointer-events:none;z-index:6;will-change:left,top;filter:drop-shadow(0 0 16px rgba(56,189,248,.7))}
+.camera-pip{position:absolute;bottom:180px;right:16px;width:160px;height:120px;border-radius:16px;overflow:hidden;border:2px solid rgba(56,189,248,.3);box-shadow:0 8px 32px rgba(0,0,0,.5);z-index:10;opacity:0;transform:scale(.95);transition:opacity .4s ease,transform .4s ease;background:#000}
+.camera-pip--active{opacity:1;transform:scale(1)}
+.camera-pip__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);opacity:.001}
+.camera-pip__canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:14px}
+.camera-pip__label{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.55);color:#38bdf8;font-size:.65rem;font-family:Nunito,sans-serif;font-weight:700;letter-spacing:.5px;padding:2px 8px;border-radius:20px}
+.tank-hud{position:absolute;top:16px;left:16px;right:16px;z-index:10;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.tank-hud__score{background:rgba(0,0,0,.45);backdrop-filter:blur(8px);border:1px solid rgba(56,189,248,.3);border-radius:50px;padding:8px 20px;color:#fff;font-family:Nunito,sans-serif;font-size:1.1rem;font-weight:700}
+.tank-hud__controls{display:flex;gap:8px;pointer-events:all}
+.hud-btn{background:rgba(0,0,0,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:7px 16px;color:#e0f2fe;font-family:Nunito,sans-serif;font-size:.8rem;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s}
+.hud-btn:hover{background:rgba(56,189,248,.2);border-color:rgba(56,189,248,.5)}
+.hud-btn--exit{border-color:rgba(239,68,68,.4);color:#fca5a5}
+.hud-btn--exit:hover{background:rgba(239,68,68,.2);border-color:rgba(239,68,68,.6)}
+.score-popup{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:20;display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.55);backdrop-filter:blur(12px);border:1px solid rgba(56,189,248,.4);border-radius:50px;padding:12px 28px;color:#fff;font-family:Nunito,sans-serif;font-size:1.4rem;font-weight:800;animation:slide-up .3s ease;pointer-events:none}
+.tracking-status{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(3,8,16,.75);backdrop-filter:blur(10px)}
+.ts-icon{font-size:3rem}
+.ts-msg{font-family:Nunito,sans-serif;font-size:1.3rem;font-weight:700;color:#e0f2fe}
+.ts-sub{font-family:Nunito,sans-serif;font-size:.85rem;color:rgba(147,197,253,.7);text-align:center;max-width:300px}
+.ts-btn{margin-top:8px;padding:12px 32px;background:linear-gradient(135deg,#0ea5e9,#0284c7);border:none;border-radius:50px;color:#fff;font-family:Nunito,sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;transition:transform .15s ease}
+.ts-btn:hover{transform:scale(1.04)}
+.ts-skip{background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:50px;padding:8px 20px;color:rgba(255,255,255,.5);font-family:Nunito,sans-serif;font-size:.78rem;cursor:pointer;transition:color .2s,border-color .2s}
+.ts-skip:hover{color:#e0f2fe;border-color:rgba(255,255,255,.5)}
+.tank-surface{position:absolute;top:0;left:0;right:0;height:20px;z-index:8;pointer-events:none;animation:shimmer 4s ease-in-out infinite}
+@media(max-width:600px){.camera-pip{width:110px;height:82px;bottom:160px;right:10px}.tank-hud__score{font-size:.9rem;padding:6px 14px}.hud-btn{font-size:.72rem;padding:6px 12px}}

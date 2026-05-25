@@ -1,0 +1,7 @@
+.bubbles-layer{position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.bubble{position:absolute;bottom:10%;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.75),rgba(255,255,255,.1) 55%,transparent 75%);
+  border:1px solid rgba(255,255,255,.35);
+  animation:bubble-rise linear infinite;transform:translateX(var(--wobble,0))}
+.bubble::after{content:'';position:absolute;top:20%;left:22%;width:30%;height:20%;
+  background:rgba(255,255,255,.6);border-radius:50%;transform:rotate(-30deg)}

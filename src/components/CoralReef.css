@@ -1,0 +1,8 @@
+.coral-reef{position:absolute;bottom:0;left:0;right:0;height:200px;pointer-events:none;z-index:3}
+.coral-branch{position:absolute;animation:coral-sway 3.5s ease-in-out infinite;transform-origin:bottom center;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+.brain-coral{position:absolute;animation:starfish-pulse 5s ease-in-out infinite;filter:drop-shadow(0 4px 12px rgba(0,0,0,.3))}
+.tube-coral{position:absolute;animation:seaweed-sway 3s ease-in-out infinite;transform-origin:bottom center}
+.seaweed-stalk{position:absolute;animation:seaweed-sway 2.8s ease-in-out infinite;transform-origin:bottom center;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
+.sandy-bottom{position:absolute;bottom:0;left:0;right:0;height:70px;overflow:hidden}
+.sand-layer{position:absolute;inset:0;border-radius:30% 30% 0 0/50% 50% 0 0;transition:background 2s ease}
+.sand-details{position:absolute;inset:0}
